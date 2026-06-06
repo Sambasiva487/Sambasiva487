@@ -76,10 +76,7 @@ Full Stack Software Engineer with 3+ years of experience building secure, scalab
 ## Connect With Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/sambasivareddykoki" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:sambasivareddykoki@gmail.com">
+<a href="mailto:sambasivareddykoki@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
 </p>
@@ -110,10 +107,7 @@ Full Stack Software Engineer with 3+ years of experience building secure, scalab
 ## Let's Connect
 
 <p align="center">
-  <a href="https://linkedin.com/in/sambasivareddykoki" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:sambasivareddykoki@gmail.com">
+<a href="mailto:sambasivareddykoki@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
 </p>
